@@ -1,0 +1,62 @@
+.upload-zone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  background: #fafbfc;
+  transition: border-color 0.15s, background 0.15s;
+  outline: none;
+  user-select: none;
+}
+
+.upload-zone:hover:not(.disabled),
+.upload-zone:focus:not(.disabled) {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.upload-zone.dragging {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.upload-zone.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.upload-input {
+  display: none;
+}
+
+.upload-icon {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: center;
+}
+
+.upload-primary {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.upload-secondary {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+.upload-link {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.upload-hint {
+  margin-top: 0.625rem;
+  font-size: 0.8125rem;
+  color: #9ca3af;
+}

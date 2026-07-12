@@ -1,0 +1,9 @@
+.env
+   civicai/.env
+   __pycache__/
+   civicai/__pycache__/
+   node_modules/
+   civicai-frontend/node_modules/
+   dist/
+   civicai-frontend/dist/
+   .venv/
