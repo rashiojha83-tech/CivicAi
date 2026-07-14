@@ -4,7 +4,7 @@ import ResultCard from '../components/ResultCard';
 import Spinner from '../components/Spinner';
 import './ReportPage.css';
 
-const API_URL = 'http://localhost:8000/analyze';
+const API_URL = 'https://civicai-1-wheg.onrender.com/analyze';
 
 export default function ReportPage() {
   const [file, setFile] = useState(null);
